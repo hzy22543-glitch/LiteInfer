@@ -1,0 +1,25 @@
+# Downloaded models and local runs
+/models/
+/runs/
+/build/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.bf16
+*.f32
+*.npy
+*.o
+*.so
+*.out
+*.log
+__pycache__/
+*.py[cod]
+.venv*/
+.env*
+.vscode/
+.idea/
+.DS_Store
+*.nsys-rep
+*.ncu-rep
