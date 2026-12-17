@@ -1,0 +1,398 @@
+{
+  "default": {
+    "prompt": "The capital of France is",
+    "input_ids": [
+      785,
+      6722,
+      315,
+      9625,
+      374
+    ],
+    "steps": [
+      {
+        "file": "logits_0.f32",
+        "size": 151936,
+        "token": 12095
+      },
+      {
+        "file": "logits_1.f32",
+        "size": 151936,
+        "token": 13
+      },
+      {
+        "file": "logits_2.f32",
+        "size": 151936,
+        "token": 576
+      },
+      {
+        "file": "logits_3.f32",
+        "size": 151936,
+        "token": 6722
+      }
+    ],
+    "torch": "2.13.0+cu132",
+    "transformers": "5.17.0",
+    "dtype": "bfloat16",
+    "attention": "eager",
+    "layer0": {
+      "step0_embedding.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_norm1.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_q_proj.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_k_proj.bf16": [
+        1,
+        5,
+        256
+      ],
+      "step0_v_proj.bf16": [
+        1,
+        5,
+        256
+      ],
+      "step0_attention.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_o_proj.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_residual.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_norm2.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_gate_proj.bf16": [
+        1,
+        5,
+        8960
+      ],
+      "step0_up_proj.bf16": [
+        1,
+        5,
+        8960
+      ],
+      "step0_swiglu.bf16": [
+        1,
+        5,
+        8960
+      ],
+      "step0_down_proj.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step0_block.bf16": [
+        1,
+        5,
+        1536
+      ],
+      "step1_embedding.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_norm1.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_q_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_k_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step1_v_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step1_attention.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_o_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_residual.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_norm2.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_gate_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step1_up_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step1_swiglu.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step1_down_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step1_block.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_embedding.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_norm1.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_q_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_k_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step2_v_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step2_attention.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_o_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_residual.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_norm2.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_gate_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step2_up_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step2_swiglu.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step2_down_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step2_block.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_embedding.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_norm1.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_q_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_k_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step3_v_proj.bf16": [
+        1,
+        1,
+        256
+      ],
+      "step3_attention.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_o_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_residual.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_norm2.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_gate_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step3_up_proj.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step3_swiglu.bf16": [
+        1,
+        1,
+        8960
+      ],
+      "step3_down_proj.bf16": [
+        1,
+        1,
+        1536
+      ],
+      "step3_block.bf16": [
+        1,
+        1,
+        1536
+      ]
+    }
+  },
+  "extended": {
+    "cases": {
+      "single": [
+        785
+      ],
+      "repeat": [
+        785,
+        6722,
+        6722,
+        6722,
+        374
+      ],
+      "chinese": [
+        105538,
+        59975,
+        100132
+      ],
+      "len15": [
+        785,
+        6722,
+        315,
+        9625,
+        374,
+        12095,
+        13,
+        576,
+        6722,
+        315,
+        6323,
+        374,
+        26194,
+        13,
+        576
+      ],
+      "len16": [
+        785,
+        6722,
+        315,
+        9625,
+        374,
+        12095,
+        13,
+        576,
+        6722,
+        315,
+        6323,
+        374,
+        26194,
+        13,
+        576,
+        6722
+      ],
+      "len17": [
+        785,
+        6722,
+        315,
+        9625,
+        374,
+        12095,
+        13,
+        576,
+        6722,
+        315,
+        6323,
+        374,
+        26194,
+        13,
+        576,
+        6722,
+        315
+      ]
+    },
+    "torch": "2.13.0+cu132",
+    "transformers": "5.17.0",
+    "attention": "eager",
+    "dtype": "bfloat16",
+    "capacity": 17
+  }
+}

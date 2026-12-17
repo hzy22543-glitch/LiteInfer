@@ -1,0 +1,123 @@
+===== layer =====
+本次目录 $RUN/layer.ax3I7t
+精度路径 base
+step0 T=5 start_pos=0 input_id=374
+step1 T=1 start_pos=5 input_id=12095
+step2 T=1 start_pos=6 input_id=13
+step3 T=1 start_pos=7 input_id=576
+six T=6 start_pos=0 input_id=12095
+step0 检查点       差异项/总数        max_abs      rel_l2
+  q_proj       2113/7680           0.25   0.00252111
+  k_proj        256/1280         0.0625  6.04359e-05
+  v_proj        418/1280      0.0078125   0.00230089
+  attention    3769/7680       0.760254     0.129683
+  block        6997/7680          0.625     0.133426
+  首个差异 q_proj
+step1 检查点       差异项/总数        max_abs      rel_l2
+  q_proj        383/1536         0.0625   0.00161755
+  k_proj         53/256         0.03125   5.2255e-05
+  v_proj         63/256       0.0078125   0.00224064
+  attention     637/1536      0.0832825    0.0211092
+  block        1388/1536      0.0341797    0.0163458
+  首个差异 q_proj
+step2 检查点       差异项/总数        max_abs      rel_l2
+  q_proj        434/1536            0.5   0.00239777
+  k_proj         59/256          0.0625  6.88966e-05
+  v_proj         89/256        0.015625   0.00401395
+  attention     857/1536       0.381836     0.144635
+  block        1531/1536           0.75     0.211719
+  首个差异 q_proj
+step3 检查点       差异项/总数        max_abs      rel_l2
+  q_proj        465/1536           0.25   0.00241931
+  k_proj         52/256          0.0625  6.88836e-05
+  v_proj         77/256        0.015625   0.00345791
+  attention     854/1536       0.564941    0.0721932
+  block        1496/1536      0.0820312    0.0496131
+  首个差异 q_proj
+全量 6 行 vs 5+1，分别报告前五行和 Paris 的相对 L2 误差
+  q_proj      prefix=0 Paris=7.685387e-05
+  k_proj      prefix=0.000207842 Paris=3.33015e-05
+  v_proj      prefix=0.002436435 Paris=0.001720478
+  attention   prefix=0.03785979 Paris=0.001785259
+  block       prefix=0.03790389 Paris=0.004142523
+精度路径 bias
+step0 T=5 start_pos=0 input_id=374
+step1 T=1 start_pos=5 input_id=12095
+step2 T=1 start_pos=6 input_id=13
+step3 T=1 start_pos=7 input_id=576
+six T=6 start_pos=0 input_id=12095
+step0 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/7680              0            0
+  k_proj          0/1280              0            0
+  v_proj          0/1280              0            0
+  attention       1/7680    0.000488281  1.70981e-05
+  block         372/7680      0.0078125  0.000667404
+  首个差异 attention
+step1 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention       0/1536              0            0
+  block           0/1536              0            0
+  首个差异 无
+step2 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention     109/1536      0.0117188   0.00238402
+  block        1169/1536        0.03125   0.00577218
+  首个差异 attention
+step3 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention     247/1536      0.0546875    0.0110955
+  block        1310/1536         0.0625   0.00907671
+  首个差异 attention
+全量 6 行 vs 5+1，分别报告前五行和 Paris 的相对 L2 误差
+  q_proj      prefix=0 Paris=3.84225e-05
+  k_proj      prefix=1.583947e-06 Paris=0
+  v_proj      prefix=2.30922e-06 Paris=0
+  attention   prefix=1.85092e-06 Paris=0
+  block       prefix=0.0003413888 Paris=0.001789178
+精度路径 aligned
+step0 T=5 start_pos=0 input_id=374
+step1 T=1 start_pos=5 input_id=12095
+step2 T=1 start_pos=6 input_id=13
+step3 T=1 start_pos=7 input_id=576
+six T=6 start_pos=0 input_id=12095
+step0 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/7680              0            0
+  k_proj          0/1280              0            0
+  v_proj          0/1280              0            0
+  attention       1/7680    0.000488281  1.70981e-05
+  block         372/7680      0.0078125  0.000667404
+  首个差异 attention
+step1 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention       0/1536              0            0
+  block           0/1536              0            0
+  首个差异 无
+step2 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention       0/1536              0            0
+  block           0/1536              0            0
+  首个差异 无
+step3 检查点       差异项/总数        max_abs      rel_l2
+  q_proj          0/1536              0            0
+  k_proj          0/256               0            0
+  v_proj          0/256               0            0
+  attention       0/1536              0            0
+  block           0/1536              0            0
+  首个差异 无
+全量 6 行 vs 5+1，分别报告前五行和 Paris 的相对 L2 误差
+  q_proj      prefix=0 Paris=3.84225e-05
+  k_proj      prefix=1.583947e-06 Paris=0
+  v_proj      prefix=2.30922e-06 Paris=0
+  attention   prefix=1.85092e-06 Paris=0
+  block       prefix=0.0003413888 Paris=0.001789178
+compare PASS 第 0 层 aligned 检查通过

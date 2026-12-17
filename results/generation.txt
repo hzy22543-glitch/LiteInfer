@@ -1,0 +1,55 @@
+===== model =====
+本次目录 $RUN/model.GTxAWp
+
+运行 one
+logits_0 T=5 start_pos=0 cached_len=5 input_id=374
+第 0 层交换后的 t.x vs 模型 block max_abs=0.0078125 rel_l2=0.00066740434
+one PASS 单层传递通过
+
+运行 prefill
+logits_0 T=5 start_pos=0 cached_len=5 input_id=374 pred_id=12095
+step0 ref    top1=12095(19.75) top2=7407(18.625) margin=1.125
+      actual top1=12095(19.75) top2=7407(18.625) margin=1.125
+step0 vs 模型 max_abs=0.3125 rel_l2=0.021732572
+prefill PASS 预测 ID [12095]
+
+运行 replay
+logits_0 T=5 start_pos=0 cached_len=5 input_id=374 pred_id=12095
+logits_1 T=1 start_pos=5 cached_len=6 input_id=12095 pred_id=13
+logits_2 T=1 start_pos=6 cached_len=7 input_id=13 pred_id=576
+logits_3 T=1 start_pos=7 cached_len=8 input_id=576 pred_id=6722
+six T=6 start_pos=0 cached_len=6 input_id=12095 pred_id=13
+step0 ref    top1=12095(19.75) top2=7407(18.625) margin=1.125
+      actual top1=12095(19.75) top2=7407(18.625) margin=1.125
+step0 vs 模型 max_abs=0.3125 rel_l2=0.021732572
+step1 ref    top1=13(22.625) top2=11(22.375) margin=0.25
+      actual top1=13(22.625) top2=11(22.375) margin=0.25
+step1 vs 模型 max_abs=0.203125 rel_l2=0.012644706
+step2 ref    top1=576(16.875) top2=12095(16.125) margin=0.75 与第二项同分的ID=[12095, 15920]
+      actual top1=576(17) top2=1084(16.125) margin=0.875 与第二项同分的ID=[1084, 12095, 15920]
+step2 vs 模型 max_abs=0.234375 rel_l2=0.016515207
+step3 ref    top1=6722(20) top2=3146(18) margin=2 与第二项同分的ID=[3146, 8585]
+      actual top1=6722(20.125) top2=3146(18) margin=2.125 与第二项同分的ID=[3146, 8585]
+step3 vs 模型 max_abs=0.140625 rel_l2=0.0092555075
+全量六行末行 top1=13(22.625) top2=11(22.375) margin=0.25
+5+1 vs 全量 6 max_abs=0.203125 rel_l2=0.014727912
+replay PASS 预测 ID [12095, 13, 576, 6722]
+
+运行 greedy
+logits_0 T=5 start_pos=0 cached_len=5 input_id=374 pred_id=12095
+logits_1 T=1 start_pos=5 cached_len=6 input_id=12095 pred_id=13
+logits_2 T=1 start_pos=6 cached_len=7 input_id=13 pred_id=576
+logits_3 T=1 start_pos=7 cached_len=8 input_id=576 pred_id=6722
+step0 ref    top1=12095(19.75) top2=7407(18.625) margin=1.125
+      actual top1=12095(19.75) top2=7407(18.625) margin=1.125
+step0 vs 模型 max_abs=0.3125 rel_l2=0.021732572
+step1 ref    top1=13(22.625) top2=11(22.375) margin=0.25
+      actual top1=13(22.625) top2=11(22.375) margin=0.25
+step1 vs 模型 max_abs=0.203125 rel_l2=0.012644706
+step2 ref    top1=576(16.875) top2=12095(16.125) margin=0.75 与第二项同分的ID=[12095, 15920]
+      actual top1=576(17) top2=1084(16.125) margin=0.875 与第二项同分的ID=[1084, 12095, 15920]
+step2 vs 模型 max_abs=0.234375 rel_l2=0.016515207
+step3 ref    top1=6722(20) top2=3146(18) margin=2 与第二项同分的ID=[3146, 8585]
+      actual top1=6722(20.125) top2=3146(18) margin=2.125 与第二项同分的ID=[3146, 8585]
+step3 vs 模型 max_abs=0.140625 rel_l2=0.0092555075
+greedy PASS 预测 ID [12095, 13, 576, 6722]

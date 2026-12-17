@@ -1,0 +1,66 @@
+===== smoke =====
+本次目录 $RUN/model.S8tLaK
+case0_full T=1 start_pos=0 cached_len=1 input_id=785 pred_id=2701
+case1_full T=5 start_pos=0 cached_len=5 input_id=374 pred_id=264
+case1_prefix T=4 start_pos=0 cached_len=4 input_id=6722 pred_id=315
+case1_inc T=1 start_pos=4 cached_len=5 input_id=374 pred_id=264
+case2_full T=3 start_pos=0 cached_len=3 input_id=100132 pred_id=68990
+case2_prefix T=2 start_pos=0 cached_len=2 input_id=59975 pred_id=38989
+case2_inc T=1 start_pos=2 cached_len=3 input_id=100132 pred_id=68990
+case3_full T=15 start_pos=0 cached_len=15 input_id=576 pred_id=6722
+case3_prefix T=14 start_pos=0 cached_len=14 input_id=13 pred_id=576
+case3_inc T=1 start_pos=14 cached_len=15 input_id=576 pred_id=6722
+case4_full T=16 start_pos=0 cached_len=16 input_id=6722 pred_id=315
+case4_prefix T=15 start_pos=0 cached_len=15 input_id=576 pred_id=6722
+case4_inc T=1 start_pos=15 cached_len=16 input_id=6722 pred_id=315
+case5_full T=17 start_pos=0 cached_len=17 input_id=315 pred_id=279
+case5_prefix T=16 start_pos=0 cached_len=16 input_id=6722 pred_id=315
+case5_inc T=1 start_pos=16 cached_len=17 input_id=315 pred_id=279
+已拒绝越界追加，cached_len=17
+
+
+case0 single T=1 'The'
+ref  top1=2701(19.625) top2=220(16.125) margin=3.5
+full top1=2701(19.625) top2=220(16.125) margin=3.5
+全量 vs 模型 max_abs=0 rel_l2=0
+
+case1 repeat T=5 'The capital capital capital is'
+ref  top1=264(18.75) top2=279(18.5) margin=0.25
+full top1=264(18.875) top2=279(18.625) margin=0.25
+inc  top1=264(18.75) top2=279(18.625) margin=0.125
+全量 vs 模型 max_abs=0.16601562 rel_l2=0.0086930781
+增量 vs 模型 max_abs=0.25 rel_l2=0.013950331
+增量 vs 全量 max_abs=0.265625 rel_l2=0.015743006
+
+case2 chinese T=3 '中国的首都是'
+ref  top1=68990(16.5) top2=2130(16.25) margin=0.25
+full top1=68990(16.5) top2=2130(16.25) margin=0.25
+inc  top1=68990(16.5) top2=2130(16.125) margin=0.375
+全量 vs 模型 max_abs=0.0625 rel_l2=0.00012771962
+增量 vs 模型 max_abs=0.28125 rel_l2=0.012863118
+增量 vs 全量 max_abs=0.28125 rel_l2=0.01286315
+
+case3 len15 T=15 'The capital of France is Paris. The capital of Japan is Tokyo. The'
+ref  top1=6722(22.125) top2=92999(17) margin=5.125
+full top1=6722(22) top2=92999(16.875) margin=5.125
+inc  top1=6722(22.125) top2=92999(17) margin=5.125
+全量 vs 模型 max_abs=0.34375 rel_l2=0.025999676
+增量 vs 模型 max_abs=0.296875 rel_l2=0.02306299
+增量 vs 全量 max_abs=0.1875 rel_l2=0.011340308
+
+case4 len16 T=16 'The capital of France is Paris. The capital of Japan is Tokyo. The capital'
+ref  top1=315(27.25) top2=374(21) margin=6.25
+full top1=315(27.25) top2=374(21.125) margin=6.125
+inc  top1=315(27.25) top2=374(21.125) margin=6.125
+全量 vs 模型 max_abs=0.453125 rel_l2=0.028997916
+增量 vs 模型 max_abs=0.40625 rel_l2=0.026531192
+增量 vs 全量 max_abs=0.1875 rel_l2=0.01143409
+
+case5 len17 T=17 'The capital of France is Paris. The capital of Japan is Tokyo. The capital of'
+ref  top1=279(20.75) top2=9856(20.75) margin=0 与第二项同分的ID=[279, 9856, 15344]
+full top1=279(20.5) top2=6864(20.5) margin=0 与第二项同分的ID=[279, 6864, 9856, 15344]
+inc  top1=279(20.625) top2=15344(20.625) margin=0 与第二项同分的ID=[279, 15344]
+全量 vs 模型 max_abs=0.375 rel_l2=0.026125164
+增量 vs 模型 max_abs=0.3125 rel_l2=0.021815051
+增量 vs 全量 max_abs=0.25 rel_l2=0.015135446
+smoke PASS 六组输入，五组增量对拍，容量边界检查通过
